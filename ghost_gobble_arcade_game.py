@@ -30,7 +30,9 @@ def eat_ghost(power_pellet_active, touching_ghost):
 print(f'O resultado da função eat_gost é: {eat_ghost(False, False)}')
 
 """
-Tarefa 2 Defina a função score() que recebe dois parâmetros (se PAC-Man está tocando uma 
+Tarefa 2 Defina se Pac-Man pontuou
+
+Defina a função score() que recebe dois parâmetros (se PAC-Man está tocando uma 
 bolinha de energia e se Pac-Man está tocando um ponto) e retorna um valor booleano se 
 Pac-Man marcou. A função deve retornar True se Pac-Man estiver tocando um bolinha de energia 
 ou um ponto.
@@ -41,6 +43,23 @@ def score(touching_power_pellet, touching_dot):
     
 
 print(f'O resultado da função score é: {score(False, False)}')
+
+"""
+Tarefa 3 Defina se Pac-Man perdeu
+
+Defina a função lose() que recebe dois parâmetros (se Pac-Man tinha um power pellet ativo e se está 
+tocando um ghost) e retorne um valor booleano se Pac-Man perdeu. A função deve retornar True se Pac-Man 
+está tocando um fantasma e não tem um power pellet ativo.
+"""
+
+def lose(power_pellet_active, touching_ghost):
+     if (power_pellet_active == False and touching_ghost == True):
+          return True
+     else:
+          return False
+
+print(f'O resultado da função lose é: {lose(False, True)}')
+
 
 
 
