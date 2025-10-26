@@ -27,7 +27,7 @@ def eat_ghost(power_pellet_active, touching_ghost):
         return True
     
 
-print(eat_ghost(False, False))
+print(f'O resultado da função eat_gost é: {eat_ghost(False, False)}')
 
 """
 Tarefa 2 Defina a função score() que recebe dois parâmetros (se PAC-Man está tocando uma 
@@ -37,15 +37,12 @@ ou um ponto.
 """
 
 def score(touching_power_pellet, touching_dot):
-    if(touching_power_pellet == True or touching_dot == True):
-        return True
-    elif(touching_power_pellet == True or touching_dot == False):
-        return True
-    elif(touching_power_pellet == False or touching_dot == True):
-        return True
-    elif(touching_power_pellet == False or touching_dot == False):
-        return False
+        return (touching_power_pellet or touching_dot)
     
 
-print(score(False, False))
+print(f'O resultado da função score é: {score(False, False)}')
+
+
+
+
 
