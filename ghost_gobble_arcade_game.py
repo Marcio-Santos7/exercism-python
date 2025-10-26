@@ -19,12 +19,7 @@ projétil de energia ativo e estiver tocando um fantasma.
 def eat_ghost(power_pellet_active, touching_ghost):
     if power_pellet_active == True and touching_ghost == True:
         return True
-    elif power_pellet_active == True and touching_ghost == False:
-        return False
-    elif power_pellet_active == False and touching_ghost == True:
-        return False
-    elif power_pellet_active == False and touching_ghost == False:
-        return True
+    return False
     
 
 print(f'O resultado da função eat_gost é: {eat_ghost(False, False)}')
