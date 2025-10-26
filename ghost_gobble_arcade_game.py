@@ -29,3 +29,23 @@ def eat_ghost(power_pellet_active, touching_ghost):
 
 print(eat_ghost(False, False))
 
+"""
+Tarefa 2 Defina a função score() que recebe dois parâmetros (se PAC-Man está tocando uma 
+bolinha de energia e se Pac-Man está tocando um ponto) e retorna um valor booleano se 
+Pac-Man marcou. A função deve retornar True se Pac-Man estiver tocando um bolinha de energia 
+ou um ponto.
+"""
+
+def score(touching_power_pellet, touching_dot):
+    if(touching_power_pellet == True or touching_dot == True):
+        return True
+    elif(touching_power_pellet == True or touching_dot == False):
+        return True
+    elif(touching_power_pellet == False or touching_dot == True):
+        return True
+    elif(touching_power_pellet == False or touching_dot == False):
+        return False
+    
+
+print(score(False, False))
+
