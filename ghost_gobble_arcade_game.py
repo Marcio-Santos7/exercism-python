@@ -47,10 +47,8 @@ está tocando um fantasma e não tem um power pellet ativo.
 """
 
 def lose(power_pellet_active, touching_ghost):
-     if power_pellet_active == False and touching_ghost == True:
-          return True
-     else:
-          return False
+     return (power_pellet_active is False and touching_ghost is True)
+     return False
 
 print(f'O resultado da função lose é: {lose(False, True)}')
 
