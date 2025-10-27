@@ -48,6 +48,7 @@ está tocando um fantasma e não tem um power pellet ativo.
 def lose(power_pellet_active, touching_ghost):
      return (power_pellet_active is False and touching_ghost is True)
 
+
 print(f'O resultado da função lose é: {lose(False, True)}')
 
 """
@@ -66,10 +67,8 @@ def win(has_eaten_all_dots, power_pellet_active, touching_ghost):
             return True
         if power_pellet_active is False and touching_ghost is False:
              return True
-        else:
-            return False
-    else:
         return False
+    return False
 
 print(f'O resultado da função win é: {win(True, False, False)}')
 
