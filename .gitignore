@@ -1,2 +1,7 @@
 # Ignorar pastas
 arquivos_de_refatoracao
+
+# Arquivos de IDE/Editor
+.vscode/
+ 
+
