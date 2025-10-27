@@ -63,10 +63,10 @@ definidos na tarefa 3.
 """
 
 def win(has_eaten_all_dots, power_pellet_active, touching_ghost):
-    if has_eaten_all_dots == True:
-        if power_pellet_active == True and touching_ghost == True:
+    if has_eaten_all_dots is True:
+        if power_pellet_active is True and touching_ghost is True:
             return True
-        elif power_pellet_active == False and touching_ghost == False:
+        if power_pellet_active is False and touching_ghost is False:
              return True
         else:
             return False
