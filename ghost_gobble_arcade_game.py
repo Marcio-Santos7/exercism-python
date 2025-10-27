@@ -17,12 +17,11 @@ projétil de energia ativo e estiver tocando um fantasma.
 """
 
 def eat_ghost(power_pellet_active, touching_ghost):
-    if power_pellet_active == True and touching_ghost == True:
-        return True
+    return (power_pellet_active == True and touching_ghost == True)
     return False
     
 
-print(f'O resultado da função eat_gost é: {eat_ghost(False, False)}')
+print(f'O resultado da função eat_gost é: {eat_ghost(True, True)}')
 
 """
 Tarefa 2 Defina se Pac-Man pontuou
